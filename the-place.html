@@ -5,45 +5,95 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>THE place · Jucu de Sus</title>
   <meta name="description" content="THE place este un spațiu din Jucu de Sus pentru joacă, socializare și creștere armonioasă, pentru copii de 0–3 ani și părinții lor.">
+  <meta property="og:title" content="THE place · Jucu de Sus">
+  <meta property="og:description" content="Un spațiu pentru joacă, socializare și creștere armonioasă, pentru copii de 0–3 ani și adulții care îi însoțesc.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:image" content="images/spatiu-2.jpg">
   <link rel="icon" href="images/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Nunito:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body class="place" data-page="place">
+  <a class="skip" href="#continut">Sari la conținut</a>
   <div class="topbar">
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="THE place, pagina principală">
-      <img src="images/logo.png" alt="">
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Meniu</button>
-    <nav id="site-nav" class="site-nav">
-      <a href="index.html" data-page="home">Acasă</a>
-      <a href="calatoria.html" data-page="journey">Călătoria</a>
-      <a href="the-place.html" data-page="place">THE place</a>
-      <a href="servicii.html" data-page="services">Servicii</a>
-      <a href="cuvinte.html" data-page="words">Cuvinte din izvor</a>
-    </nav>
-  </header>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="THE place, pagina principală">
+        <img src="images/logo.png" alt="" width="64" height="64">
+        <span class="wordmark">THE place</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Meniu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Pagini">
+        <a href="calatoria.html" data-page="journey">Călătoria</a>
+        <a href="the-place.html" data-page="place">THE place</a>
+        <a href="servicii.html" data-page="services">Întâlniri & activități</a>
+        <a href="cuvinte.html" data-page="words">Cuvinte din izvor</a>
+        <a class="nav-cta" href="servicii.html#inscriere" data-register>Înscriere</a>
+      </nav>
+    </header>
   </div>
 
-  <main>
-    <section class="section blush">
-      <div class="wrap">
-        <p class="script-line">Există ani care întreabă și ani care răspund</p>
+  <main id="continut" class="room">
+    <section class="room-hero">
+      <div>
+        <p class="accent-script">Un proiect — un copil</p>
+        <h1>THE place este o dorință a inimii, un vis devenit realitate.</h1>
+        <p class="lede">Un mediu pregătit cu grijă, în care fiecare copil este respectat și încurajat să descopere lumea în ritmul său.</p>
+        <a class="text-link" href="#mediu">Descoperă spațiul ↓</a>
+      </div>
+      <figure class="room-hero-photo">
+        <img src="images/spatiu-3.jpg" width="2399" height="1350" alt="Colț de lectură cu bibliotecă, canapea joasă și măsuță cu telefon de jucărie.">
+      </figure>
+    </section>
+
+    <section id="mediu" class="room-block">
+      <div class="room-read">
+        <h2>Un mediu pregătit</h2>
+        <p>Acest loc este pregătit să găzduiască părinți și copii cu vârsta cuprinsă între 0 și 3 ani. Un spațiu pentru joacă, socializare și creștere armonioasă.</p>
+        <p>THE place este locul gândit și amenajat până în cele mai mici detalii pentru a găzdui copii cu vârste cuprinse între 0 și 3 ani însoțiți de părinți respectiv alți îngrijitori.</p>
+        <p>Mediul pregătit în cele mai mici detalii — pentru încurajarea dobândirii autonomiei la îmbrăcat/dezbrăcat, încălțat/descălțat, dobândirea și dezvoltarea limbajului, dezvoltarea motricității fine, dezvoltarea concentrării, coordonarea mână-ochi etc.</p>
+      </div>
+      <div class="room-gallery">
+        <figure>
+          <img src="images/spatiu-1.jpg" width="1350" height="2399" alt="Zona baby: saltea, oglindă joasă și raft în formă de căsuță cu cărți și jucării." loading="lazy" decoding="async">
+          <figcaption>Zona baby</figcaption>
+        </figure>
+        <figure>
+          <img src="images/spatiu-2.jpg" width="2399" height="1350" alt="Raft alb cu puzzle-uri, mărgele și jucării de motricitate fină." loading="lazy" decoding="async">
+          <figcaption>Motricitate fină</figcaption>
+        </figure>
+        <figure>
+          <img src="images/cercul.jpg" width="2016" height="1512" alt="Copii adunați în cerc pe covor, alături de un adult, într-o sală luminoasă." loading="lazy" decoding="async">
+          <figcaption>Întâlnire în cerc</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="room-block">
+      <div class="room-read">
+        <p>Clădim împreună, cărămidă cu cărămidă, alături de părinți, bunici și alți îngrijitori, bazele unei construcții solide a relației copil-adult încă din primele luni de viață.</p>
+        <h2>Susținem principalele arii de dezvoltare ale copilului mic.</h2>
+      </div>
+      <div class="room-areas">
+        <article><h3>Emoțională</h3></article>
+        <article><h3>Socială</h3></article>
+        <article><h3>Motrică</h3></article>
+        <article><h3>Cognitivă</h3></article>
+      </div>
+    </section>
+
+    <section class="room-block">
+      <div class="room-read">
+        <p class="accent-script">Există ani care întreabă și ani care răspund</p>
         <p><strong>La un moment dat a început să se contureze în mintea mea ideea unui loc.</strong></p>
         <p>Un loc pe care să îl amenajez după placul inimii mele. Un loc în care să valorific cunoștințele și experiența mea de viață respectiv cea profesională. Un loc în care să îmi manifest creativitatea. Un loc în care ușa să fie deschisă pentru femei și pentru mame. Un loc în care să primesc părinți cu copii mici.</p>
         <p>Între timp am avut nevoie să mai trec prin câteva etape, să mai adun puțină înțelepciune și maturitate emoțională. Dar mai ales să ajung la momentul de lettin' go. Să dau drumul — fricilor, convingerilor limitative, credințelor că stă în puterea mea să controlez. Și mai ales să mă încred — într-o forță mai mare care îmi auzise dorințele și îmi ascultase rugăciunile. Să am toată încrederea că dacă dau drumul la ce nu îmi mai folosește, fac loc pentru ceea ce este menit să vină înspre mine, spre binele meu și al celorlalți.</p>
         <p>Și din acel moment s-a arătat Locul, au curs ideile, au apărut oamenii de care aveam nevoie și resursele necesare. Acel loc era mai aproape decât aș fi putut crede.</p>
-        <p>Acest loc este pregătit să găzduiască părinți și copii cu vârsta cuprinsă între 0 și 3 ani. Un spațiu pentru joacă, socializare și creștere armonioasă.</p>
-        <img class="logo" src="images/logo-mark.png" alt="">
       </div>
-    </section>
-
-    <section class="section cream">
-      <div class="wrap">
-        <p class="script-line">Un proiect = un copil</p>
+      <div class="room-read room-chapter">
+        <p class="accent-script">Un proiect = un copil</p>
         <p>Un om drag mie, felicitându-mă pentru noul proiect THE place mi-a scris:</p>
         <p class="emphasis">Ce bine că s-a născut acest loc!</p>
         <p>Într-adevăr, deschiderea THE place pot să o asociez cu o naștere. Și întreg procesul cu tot ce înseamnă etapele de dinainte și de după naștere. Un proiect este asemenea unui copil. Amândouă pornesc de la o Dorință.</p>
@@ -54,12 +104,7 @@
         <p>Perioada imediat următoare a fost cu ritm lent, odihnă. Am lăsat să se așeze toate și mi-am încărcat rezervorul cu iubire, grijă de sine, felicitările și încurajările primite. A fost nevoie de o perioadă de acomodare pe care mi-am oferit-o fără să pun presiunea unui nou început.</p>
         <p>Îmi doresc mai departe pentru puiul meu să crească frumos, să se dezvolte, să înflorească, să fie iubit și bine primit în lume.</p>
       </div>
-    </section>
-
-    <section class="section blush">
-      <div class="wrap">
-        <h1>THE place este o dorință a inimii, un vis devenit realitate.</h1>
-        <p>THE place este locul gândit și amenajat până în cele mai mici detalii pentru a găzdui copii cu vârste cuprinse între 0 și 3 ani însoțiți de părinți respectiv alți îngrijitori.</p>
+      <div class="room-read room-chapter">
         <h2>THE place este locul în care punem accent pe:</h2>
         <ul class="clean">
           <li>observarea fiecărui copil în parte, dar și a dinamicilor de grup</li>
@@ -68,61 +113,74 @@
           <li>abordarea diferitelor teme din sfera educației timpurii cu aplicabilitate în funcție de etapa de dezvoltare a fiecărui copil</li>
           <li>susținerea dezvoltării armonioase a relației dintre părinte și copilul mic</li>
         </ul>
-        <p class="emphasis">THE place este locul în care copilul este respectat și părintele este susținut.</p>
-        <p class="center">Lucrul care îți este menit te așteaptă, la fel de mult cât îl aștepți și tu.</p>
+        <p class="room-pause">Lucrul care îți este menit te așteaptă, la fel de mult cât îl aștepți și tu.</p>
       </div>
     </section>
 
-    <section class="section cream">
-      <div class="wrap wide">
-        <h2 class="center">Valori</h2>
-        <div class="values">
-          <article class="value">
-            <h3>Educație</h3>
-            <p>Credința că educația este o aventură de viață care începe la naștere.</p>
-          </article>
-          <article class="value">
-            <h3>Libertate</h3>
-            <p>Ajută-mă să fac singur. Pregătirea unui mediu în care copilul să poată acționa liber și în siguranță spre explorare și dobândirea autonomiei, cu intervenții minime din partea adultului.</p>
-            <p>Asigurarea unui cadru bazat pe repere și limite bine definite în care copilul între 0 și 3 ani se construiește pe sine.</p>
-          </article>
-          <article class="value">
-            <h3>Respect</h3>
-            <p>Construirea unei relații cu copilul bazată pe respect și încredere începând cu primele zile de viață.</p>
-          </article>
-          <article class="value">
-            <h3>Comunitate</h3>
-            <p>Aducerea împreună a copiilor, părinților, bunicilor și specialiștilor în educație timpurie într-un cadru care să asigure apartenență, siguranță, sprijin reciproc, non-judecată.</p>
-          </article>
-          <article class="value">
-            <h3>Simplitate</h3>
-            <p>Promovarea conceptului de parenting simplificat dând la o parte credințe limitative și păstrând o cale simplă de conectare și informare întru creșterea armonioasă a copiilor și părinților.</p>
-          </article>
-        </div>
+    <section class="room-block">
+      <h2>Valori</h2>
+      <div class="room-values">
+        <article>
+          <h3>Educație</h3>
+          <p>Credința că educația este o aventură de viață care începe la naștere.</p>
+        </article>
+        <article>
+          <h3>Libertate</h3>
+          <p>Ajută-mă să fac singur. Pregătirea unui mediu în care copilul să poată acționa liber și în siguranță spre explorare și dobândirea autonomiei, cu intervenții minime din partea adultului.</p>
+          <p>Asigurarea unui cadru bazat pe repere și limite bine definite în care copilul între 0 și 3 ani se construiește pe sine.</p>
+        </article>
+        <article>
+          <h3>Respect</h3>
+          <p>Construirea unei relații cu copilul bazată pe respect și încredere începând cu primele zile de viață.</p>
+        </article>
+        <article>
+          <h3>Comunitate</h3>
+          <p>Aducerea împreună a copiilor, părinților, bunicilor și specialiștilor în educație timpurie într-un cadru care să asigure apartenență, siguranță, sprijin reciproc, non-judecată.</p>
+        </article>
+        <article class="room-value-last">
+          <h3>Simplitate</h3>
+          <p>Promovarea conceptului de parenting simplificat dând la o parte credințe limitative și păstrând o cale simplă de conectare și informare întru creșterea armonioasă a copiilor și părinților.</p>
+        </article>
       </div>
     </section>
 
-    <section class="section blush">
-      <div class="wrap wide">
-        <p>Clădim împreună, cărămidă cu cărămidă, alături de părinți, bunici și alți îngrijitori, bazele unei construcții solide a relației copil-adult încă din primele luni de viață.</p>
-        <h2 class="center">Susținem principalele arii de dezvoltare a copilului mic</h2>
-        <div class="areas">
-          <article class="area"><h3>Emoțională</h3></article>
-          <article class="area"><h3>Socială</h3></article>
-          <article class="area"><h3>Motrică</h3></article>
-          <article class="area"><h3>Cognitivă</h3></article>
-        </div>
+    <section class="room-statement">
+      <p>THE place este locul în care copilul este respectat și părintele este susținut.</p>
+    </section>
+
+    <section class="room-invite">
+      <div>
+        <h2>Te așteptăm să ne descoperi.</h2>
+        <p>Descoperă întâlnirile dedicate copiilor și adulților care îi însoțesc.</p>
+        <p class="room-meta">Întâlnirile ghidate durează o oră și costă 70 lei pentru un copil însoțit de un adult.</p>
+      </div>
+      <div class="room-invite-actions">
+        <a class="btn" href="servicii.html#intalniri">Descoperă întâlnirile</a>
+        <a class="text-link" href="servicii.html#inscriere" data-register>Program și înscriere →</a>
       </div>
     </section>
   </main>
   <footer class="site-footer">
-    <span class="chip">
-      <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>
-      JUCU de SUS
-    </span>
-    <a class="chip" href="https://www.facebook.com/profile.php?id=100089195273476" target="_blank" rel="noopener">Facebook</a>
-    <a class="chip" href="https://www.instagram.com/bodea.anca/" target="_blank" rel="noopener">Instagram</a>
+    <div class="footer-inner">
+      <a class="footer-brand" href="index.html" aria-label="THE place, pagina principală">
+        <img src="images/logo.png" alt="" width="64" height="64">
+      </a>
+      <p class="footer-whisper"><span>comunitate</span><span>creștere armonioasă</span><span>joacă</span><span>educație timpurie</span><span>parenting simplificat</span></p>
+      <p class="footer-place">Jucu de Sus, Cluj</p>
+      <nav class="footer-nav" aria-label="Subsol">
+        <a href="calatoria.html">Călătoria</a>
+        <a href="the-place.html">THE place</a>
+        <a href="servicii.html">Întâlniri & activități</a>
+        <a href="cuvinte.html">Cuvinte din izvor</a>
+        <a href="servicii.html#inscriere" data-register>Înscriere</a>
+      </nav>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/profile.php?id=100089195273476" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/bodea.anca/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
   </footer>
+  <script src="js/site-config.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
